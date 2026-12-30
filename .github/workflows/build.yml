@@ -1,4 +1,5 @@
-name: Build Mod
+
+name: Build Zombie Mod
 
 on:
   workflow_dispatch:
@@ -20,11 +21,14 @@ jobs:
         with:
           gradle-version: '8.1.1'
 
-      - name: Build
-        run: gradle build
+      - name: Build mod
+        run: |
+          gradle --stop
+          gradle build --refresh-dependencies --no-daemon
 
-      - name: Save JAR
+      - name: Upload JAR
+        if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: Zombie-Mod
+          name: Zombie-Apocalypse
           path: build/libs/*.jar
