@@ -1,0 +1,18 @@
+{
+  "itemGroup.zombieapoc": "Zombie Apocalypse",
+  "message.zombieapoc.bloodmoon": "The blood moon rises... Hide!",
+  "entity.zombieapoc.walker": "Walker",
+  "item.zombieapoc.walker_spawn_egg": "Spawn Egg: Walker",
+  "entity.zombieapoc.runner": "Runner",
+  "item.zombieapoc.runner_spawn_egg": "Spawn Egg: Runner",
+  "entity.zombieapoc.spitter": "Spitter",
+  "item.zombieapoc.spitter_spawn_egg": "Spawn Egg: Spitter",
+  "entity.zombieapoc.exploder": "Exploder",
+  "item.zombieapoc.exploder_spawn_egg": "Spawn Egg: Exploder",
+  "entity.zombieapoc.brute": "Brute",
+  "item.zombieapoc.brute_spawn_egg": "Spawn Egg: Brute",
+  "entity.zombieapoc.screamer": "Screamer",
+  "item.zombieapoc.screamer_spawn_egg": "Spawn Egg: Screamer",
+  "entity.zombieapoc.boss": "King of the Dead",
+  "item.zombieapoc.boss_spawn_egg": "Spawn Egg: King of the Dead"
+}

@@ -1,0 +1,18 @@
+{
+  "itemGroup.zombieapoc": "Зомби-апокалипсис",
+  "message.zombieapoc.bloodmoon": "Восходит кровавая луна... Прячьтесь!",
+  "entity.zombieapoc.walker": "Ходячий",
+  "item.zombieapoc.walker_spawn_egg": "Яйцо: Ходячий",
+  "entity.zombieapoc.runner": "Бегун",
+  "item.zombieapoc.runner_spawn_egg": "Яйцо: Бегун",
+  "entity.zombieapoc.spitter": "Плевун",
+  "item.zombieapoc.spitter_spawn_egg": "Яйцо: Плевун",
+  "entity.zombieapoc.exploder": "Взрывун",
+  "item.zombieapoc.exploder_spawn_egg": "Яйцо: Взрывун",
+  "entity.zombieapoc.brute": "Громила",
+  "item.zombieapoc.brute_spawn_egg": "Яйцо: Громила",
+  "entity.zombieapoc.screamer": "Крикун",
+  "item.zombieapoc.screamer_spawn_egg": "Яйцо: Крикун",
+  "entity.zombieapoc.boss": "Король мёртвых",
+  "item.zombieapoc.boss_spawn_egg": "Яйцо: Король мёртвых"
+}
